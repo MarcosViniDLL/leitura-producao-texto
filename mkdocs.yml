@@ -1,0 +1,53 @@
+site_name: Leitura e Produção de Textos
+site_description: Resumos e estudos
+site_author: Marcos Vinicius
+
+theme:
+  name: material
+  language: pt-BR
+
+  palette:
+    - scheme: default
+      primary: teal
+      accent: indigo
+
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.emoji
+
+nav:
+  - 🏠 Início: index.md
+
+  - 📖 Capítulo 1 — Texto, Língua e Textualidade: capitulo-01.md
+  - 📖 Capítulo 2 — Critérios de Textualidade: capitulo-02.md
+  - 📖 Capítulo 3 — Coesão e Coerência: capitulo-03.md
+  - 📖 Capítulo 4 — Mecanismos de Coesão: capitulo-04.md
+  - 📖 Capítulo 5 — Tipologias Textuais: capitulo-05.md
+  - 📖 Capítulo 6 — Gêneros Textuais e Suportes: capitulo-06.md
+  - 🎯 Guia de Estudos — VA: guia-de-estudos.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/marcosvinidll
+
+copyright: |
+  © 2026 Marcos Vinicius De Lira Lourenço • Licenciatura em Letras • UFAPE
